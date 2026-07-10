@@ -6,5 +6,6 @@ on:
 
 jobs:
   uv:
+    runs-on: ubuntu-latest
     steps:
       - uses: astral-sh/setup-uv@7
