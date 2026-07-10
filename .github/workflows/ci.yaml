@@ -9,3 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: astral-sh/setup-uv@v7.0.0
+      - uses: wntrblm/nox@801d2c2e09772946c1717dfa89fc695d992cefcf
