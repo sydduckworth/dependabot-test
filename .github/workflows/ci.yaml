@@ -1,0 +1,9 @@
+name: CI
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  uv:
+    uses: astral-sh/setup-uv@7
