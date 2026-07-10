@@ -6,4 +6,5 @@ on:
 
 jobs:
   uv:
-    uses: astral-sh/setup-uv@7
+    steps:
+      - uses: astral-sh/setup-uv@7
